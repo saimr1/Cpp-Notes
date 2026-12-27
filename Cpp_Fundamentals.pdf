@@ -1,0 +1,6257 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (C\053\053 Fundamentals)
+/Author (Saim Rauf)
+/Subject (Deep theoretical C\053\053 fundamentals notes with examples)
+/Keywords (C\053\053\054 fundamentals\054 programming\054 Arduino\054 ESP32\054 Saim Rauf\054 saimrauf\056com)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 17
+/Kids [ 4 0 R 13 0 R 17 0 R 21 0 R 25 0 R 29 0 R 33 0 R 37 0 R 41 0 R 45 0 R 49 0 R 53 0 R 57 0 R 61 0 R 65 0 R 69 0 R 73 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 11 0 R 12 0 R ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 2435
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 685.6535 cm
+Q
+q
+1 0 0 1 57.02362 654.6535 cm
+q
+.090196 .145098 .329412 rg
+BT 1 0 0 1 0 6 Tm /F2 25 Tf 31 TL 109.3642 0 Td (C++ FUNDAMENTALS) Tj T* -109.3642 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 626.6535 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL 89.30367 0 Td (Deep Theoretical Notes, Explanations and Practical Examples) Tj T* -89.30367 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 595.9764 cm
+Q
+q
+1 0 0 1 129.2079 593.7764 cm
+q
+1.2 w
+1 J
+.376471 .647059 .980392 RG
+n 0 0 m 336.8598 0 l S
+Q
+Q
+q
+1 0 0 1 57.02362 558.7606 cm
+Q
+q
+1 0 0 1 57.02362 512.7606 cm
+q
+.576471 .772549 .992157 RG
+.6 w
+.937255 .964706 1 rg
+n -7 -7 495.2283 56 re B*
+Q
+q
+BT 1 0 0 1 0 32.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Learning objective) Tj /F1 9.2 Tf  T* (Build a strong beginner foundation in C++ so that the same ideas can later be applied to Arduino and ESP32) Tj T* (programming.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 462.7606 cm
+q
+BT 1 0 0 1 0 32.7 Tm 14 TL /F2 9.3 Tf 0 0 0 rg (Coverage) Tj /F1 9.3 Tf  T* (Program structure, comments, syntax, keywords, variables, identifiers, constants, literals, data types, uninitialized) Tj T* (variables, sizeof, type conversion and operators.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 414.7606 cm
+q
+BT 1 0 0 1 0 32.7 Tm 14 TL /F2 9.3 Tf 0 0 0 rg (Study status) Tj /F1 9.3 Tf  T* (These notes explain the concepts covered in the lessons so far. Input/output details, conditions, loops and functions) Tj T* (are listed at the end as upcoming topics, not as completed lessons.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 309.548 cm
+Q
+q
+1 0 0 1 57.02362 293.548 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 5 Tm /F1 11 Tf 16 TL 125.6697 0 Td (Prepared as a personal C++ learning reference) Tj T* -125.6697 0 Td ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+BT
+/F2-0 10 Tf
+12 TL
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 258.1978 164.4094 Tm
+(SAIMRAUF\056COM) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 218.2677 153.0709 377.0079 175.748 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 16 0 R ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 6687
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 762.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (How to use these notes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 726.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Read the theory first, then trace the example line by line. Do not try to memorize every code sample. The goal is to) Tj T* (understand what information a program stores, what operation it performs, and why the result is what it is.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 692.8661 cm
+q
+.576471 .772549 .992157 RG
+.6 w
+.937255 .964706 1 rg
+n -7 -7 495.2283 42 re B*
+Q
+q
+BT 1 0 0 1 0 18.8 Tm -0.055509 Tw 14 TL /F2 9.2 Tf 0 0 0 rg (Important distinction:) Tj /F1 9.2 Tf ( A code example in these notes is a teaching example. Some topics, such as detailed keyboard) Tj T* 0 Tw (input, have not yet been studied in depth. The final roadmap identifies those topics separately.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 656.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (1. What is C++?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 606.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (C++ is a general-purpose, compiled programming language. A programmer writes source code in a text file. A) Tj T* (compiler translates that source code into machine code or another executable form suitable for the target system.) Tj T* (The processor then executes the resulting instructions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 544.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.7 Tm /F1 9.3 Tf 14 TL (C++ is used in many areas: desktop software, game engines, operating-system components, performance-sensitive) Tj T* (applications, robotics, and embedded systems. In an embedded system, software runs on a small computer built into) Tj T* (a device. Arduino-compatible boards and ESP32 development boards are common examples of hardware that can) Tj T* (be programmed using C++-based toolchains.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 518.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (1.1 Source code, compiler and execution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 375.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 138 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 122 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Term) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 122 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Meaning) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 101 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Source code) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Human-readable instructions written by the programmer, usually) Tj T* (saved in files such as main.cpp.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 69 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Compiler) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (A program that translates C++ source code and checks it for) Tj T* (language errors.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Executable / firmware) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (The compiled program that can run on a computer or be) Tj T* (uploaded to a microcontroller.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Processor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (The hardware that executes machine instructions.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 138 m 481.2283 138 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 138 l S
+n 481.2283 0 m 481.2283 138 l S
+n 0 117 m 481.2283 117 l S
+n 0 85 m 481.2283 85 l S
+n 0 53 m 481.2283 53 l S
+n 0 21 m 481.2283 21 l S
+n 240.6142 0 m 240.6142 138 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 368.8661 cm
+Q
+q
+1 0 0 1 57.02362 334.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A simplified workflow is: write source code -> compile it -> fix any reported errors -> run the program. For a) Tj T* (microcontroller, the compiled program is typically uploaded to the board as firmware.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 308.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (1.2 Why C++ is useful for ESP32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 246.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.7 Tm /F1 9.3 Tf 14 TL (The same fundamentals apply to hardware projects. A variable can store a sensor reading, a constant can identify a) Tj T* (GPIO pin, arithmetic can convert a raw reading into a useful measurement, and conditions can decide whether an) Tj T* (LED should turn on. The hardware-specific functions are additional tools; they do not replace the underlying C++) Tj T* (language.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 210.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (2. Anatomy of a basic C++ program) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 130.7661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 64.4 Tm /F3 7.7 Tf 10.3 TL (#include <iostream>) Tj T* (using namespace std;) Tj T*  T* (int main\(\) {) Tj T* (    cout << "Hello, World!" << endl;) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 69.76614 cm
+q
+.858824 .917647 .996078 rg
+n 0 53 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Part) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Explanation) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 16 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (#include) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (A preprocessor directive that makes declarations from the) Tj T* (iostream header available to this source file.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 53 m 481.2283 53 l S
+n 0 0 m 0 53 l S
+n 481.2283 0 m 481.2283 53 l S
+n 0 0 m 481.2283 0 l S
+n 0 32 m 481.2283 32 l S
+n 240.6142 0 m 240.6142 53 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 19 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 20 0 R ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 6668
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 572.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 212 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 196 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Part) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 196 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Explanation) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 175 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (using namespace std;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 164 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Makes names in the std namespace available without writing) Tj T* (std:: before each one.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 143 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (int main\(\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Defines the main function. In a normal hosted C++ program,) Tj T* (execution begins at main.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL ({ and }) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Braces mark the body of the function, or another block.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (cout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (The standard output stream, commonly connected to the) Tj T* (terminal.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (<) Tj (<) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (The stream insertion operator. It sends a value to the output) Tj T* (stream.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (endl) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Inserts a newline and flushes the stream.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (return 0;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Returns success status from main.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 212 m 481.2283 212 l S
+n 0 191 m 0 212 l S
+n 0 0 m 0 191 l S
+n 481.2283 191 m 481.2283 212 l S
+n 481.2283 0 m 481.2283 191 l S
+n 0 0 m 481.2283 0 l S
+n 0 191 m 481.2283 191 l S
+n 240.6142 191 m 240.6142 212 l S
+n 0 159 m 481.2283 159 l S
+n 0 127 m 481.2283 127 l S
+n 0 106 m 481.2283 106 l S
+n 0 74 m 481.2283 74 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 240.6142 0 m 240.6142 191 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 565.8661 cm
+Q
+q
+1 0 0 1 57.02362 539.8661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 16 TL /F2 12.5 Tf .141176 .321569 .478431 rg (2.1 What does #include do?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 491.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (iostream is a standard C++ library header. A header makes declarations available to the source file. The iostream) Tj T* (header provides the standard stream facilities used for input and output, including cout and cin. The header is part of) Tj T* (the C++ standard library; it is not a separate third-party library that must normally be downloaded.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 443.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (A useful mental model: the standard library is a collection of ready-made C++ facilities; a header is an interface) Tj T* (through which a source file gains access to declarations for some of those facilities. The preprocessor processes the) Tj T* (#include directive before the main compilation stage.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 417.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (2.2 What is std?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 355.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.7 Tm /F1 9.3 Tf 14 TL (The standard library places many names inside a namespace named std. A namespace groups names and helps) Tj T* (avoid naming conflicts. Without a using-directive, the output statement can be written as std::cout. With using) Tj T* (namespace std;, cout can be written without the std:: prefix. In larger projects, explicitly writing std:: can make code) Tj T* (clearer and avoid bringing many names into the current scope.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 288.0661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 54.1 Tm /F3 7.7 Tf 10.3 TL (#include <iostream>) Tj T*  T* (int main\(\) {) Tj T* (    std::cout << "Hello" << std::endl;) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 262.0661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (2.3 The role of main) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 214.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (main is a function name, not a C++ keyword. A function is a named block of code. The int before main is its return) Tj T* (type. The parentheses hold the function's parameter list; in this beginner example it is empty. The braces contain the) Tj T* (statements that make up the function body.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 178.0661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (3. Comments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 142.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A comment is explanatory text in source code that the compiler does not treat as an instruction. Comments help a) Tj T* (programmer or teammate understand the intention behind code. They do not change what the program does.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 116.0661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (3.1 Single-line comments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 100.7661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (int temperature = 25; // Store a temperature reading) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 78.76614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (The two slash characters begin a comment that continues to the end of that line.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+21 0 obj
+<<
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 23 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 24 0 R ]
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 5503
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (3.2 Multi-line comments) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 712.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 43.8 Tm /F3 7.7 Tf 10.3 TL (/*) Tj T* (This section calculates a student's) Tj T* (total marks across several subjects.) Tj T* (*/) Tj T* (int totalMarks = 0;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 676.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL -0.025583 Tw (A multi-line comment begins with /* and ends with */. It can span multiple lines. Standard C++ block comments do not) Tj T* 0 Tw (nest reliably; avoid placing another /* ... */ block inside one.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 642.3661 cm
+q
+.576471 .772549 .992157 RG
+.6 w
+.937255 .964706 1 rg
+n -7 -7 495.2283 42 re B*
+Q
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Good practice:) Tj /F1 9.2 Tf ( Comment on why a decision exists, not merely repeat what an obvious line already says. For) Tj T* (example, explain why a particular limit is used rather than writing '// add two numbers' above a + expression.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 606.3661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (4. Syntax and common language rules) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 570.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Syntax is the set of rules that determines whether code is written in a form the compiler can understand. A syntax) Tj T* (error is a violation of those rules.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 544.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (4.1 Semicolons) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 524.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (A semicolon ends many C++ statements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 487.4661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 23.2 Tm /F3 7.7 Tf 10.3 TL (int age = 16;) Tj T* (cout << age;) Tj T* (return 0;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 451.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Leaving out a required semicolon can cause a compiler error. Not every C++ construct ends with a semicolon: for) Tj T* (example, the closing brace of a function is not followed by one.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 425.4661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (4.2 Braces) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 391.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Braces group statements into a block. The body of main is between its opening and closing braces. Later, braces will) Tj T* (also be used for if statements, loops and functions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 365.4661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (4.3 Case sensitivity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 345.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (C++ distinguishes uppercase and lowercase letters. age, Age and AGE are different identifiers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 319.4661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (4.4 Quotation marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 285.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Double quotation marks delimit string literals, such as "Hello". Single quotation marks delimit character literals, such) Tj T* (as 'A'. These are different types and are not interchangeable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 259.4661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (4.5 Compiler errors versus logic errors) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 211.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (A syntax or type error may stop a program from compiling. A logic error occurs when code compiles and runs but) Tj T* (does the wrong thing. For example, using addition where multiplication was intended is a logic error. Reading an) Tj T* (uninitialized local integer is also unsafe even if a compiler accepts the code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 175.4661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (5. Keywords, names and identifiers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 139.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A keyword is a reserved word with a defined role in the C++ language. Because the language already gives it a) Tj T* (meaning, it cannot be used as an ordinary variable name.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 119.4661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (Examples include int, float, double, char, bool, if, else, while, for, return, class and const.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 71.46614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (An identifier is a name chosen for a program element, such as a variable, function or class. In int age = 16;, int is a) Tj T* (type keyword and age is an identifier. main and cout are not keywords: main is the conventional entry-point function) Tj T* (name, and cout is a standard-library object.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/Contents 26 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 27 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 28 0 R ]
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 6478
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (5.1 Identifier rules) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 637.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 126 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Rule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Example) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (May contain letters, digits and underscores) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (studentAge, student_age, marks2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Must not begin with a digit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (2marks is invalid; marks2 is valid) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Must not contain spaces) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (student age is invalid) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Must not be a reserved keyword) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (class is invalid as a variable name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Case-sensitive) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (totalMarks and TotalMarks are different) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 126 m 481.2283 126 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 126 l S
+n 481.2283 0 m 481.2283 126 l S
+n 0 105 m 481.2283 105 l S
+n 0 84 m 481.2283 84 l S
+n 0 63 m 481.2283 63 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 240.6142 0 m 240.6142 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 630.8661 cm
+Q
+q
+1 0 0 1 57.02362 582.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (Names beginning with an underscore can be legal in some contexts, but certain underscore patterns are reserved to) Tj T* (the implementation. Beginners should avoid leading underscores and use descriptive names such as totalMarks or) Tj T* (sensorReading.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 556.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (5.2 Naming conventions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 522.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A naming convention is a style used consistently by a programmer or project. C++ does not require camelCase or) Tj T* (snake_case, but consistency improves readability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 485.9661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 23.2 Tm /F3 7.7 Tf 10.3 TL (int studentAge = 16;) Tj T* (int totalMarks = 550;) Tj T* (float averageMarks = 78.5f;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 449.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Prefer a meaningful name over a short unexplained name. A name such as temperatureCelsius tells the reader more) Tj T* (than x.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 413.9661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (6. Variables: declaration, initialization and assignment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 363.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (A variable is a named object that stores a value of a particular type. The type determines which values the object can) Tj T* (represent and which operations are appropriate. A variable lets a program refer to stored information by name) Tj T* (instead of repeatedly writing the raw value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 337.9661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (6.1 Declaration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 322.6661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (int age;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 286.6661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (This declares a variable named age whose type is int. It establishes the variable, but it does not explicitly give it a) Tj T* (useful initial value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 260.6661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (6.2 Initialization) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 245.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (int age = 16;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 223.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (Initialization gives an object its initial value. The declaration and initialization happen together in this statement.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 197.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (6.3 Assignment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 171.7661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 12.9 Tm /F3 7.7 Tf 10.3 TL (int age = 16;) Tj T* (age = 17;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 121.7661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (The second statement assigns a new value to the already-existing variable. The old value is replaced. Assignment is) Tj T* -0.03256 Tw (not the same thing as initialization: initialization establishes the initial value, while assignment changes the value after) Tj T* 0 Tw (the object already exists.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 95.76614 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (6.4 Declaration before use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 61.76614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A variable generally needs to be declared before the program uses its name in that scope. The compiler needs to) Tj T* (know the name and type to interpret later expressions.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+29 0 obj
+<<
+/Contents 30 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 31 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 32 0 R ]
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 7404
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (6.5 Multiple declarations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 753.5661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (int physics = 80, chemistry = 90, mathematics = 85;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 717.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (This declares three int variables. Separate declarations are often easier to read when variables have different) Tj T* (meanings or need comments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 691.5661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (6.6 Variables and memory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 629.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.7 Tm /F1 9.3 Tf 14 TL -0.082729 Tw (A variable is a language-level object, not simply a label floating in space. During execution, an object has storage and) Tj T* 0 Tw (a lifetime. The compiler and target platform determine how that storage is implemented. For beginner programs, it is) Tj T* (useful to think of a variable as a named place where a value is kept, while remembering that actual memory layout is) Tj T* (governed by the C++ implementation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 595.5661 cm
+q
+.576471 .772549 .992157 RG
+.6 w
+.937255 .964706 1 rg
+n -7 -7 495.2283 42 re B*
+Q
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Key distinction:) Tj /F1 9.2 Tf ( Declaring int age; does not mean age has been initialized to zero. For a local variable with automatic) Tj T* (storage duration, its value is indeterminate until it is initialized or assigned a valid value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 559.5661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (7. Constants) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 523.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A constant is an object whose value is not allowed to be changed through that name after initialization. The const) Tj T* (keyword expresses this restriction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 496.9661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 12.9 Tm /F3 7.7 Tf 10.3 TL (const int maximumMarks = 550;) Tj T* (const float passPercentage = 50.0f;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 474.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (Trying to assign a new value to a const object is a compile-time error.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 448.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 12.9 Tm /F3 7.7 Tf 10.3 TL (const int passMarks = 275;) Tj T* (passMarks = 300; // Error: cannot assign to a const object) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 422.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (7.1 Why constants matter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 388.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Constants make fixed rules visible and reduce accidental changes. If a program uses the same maximum mark in) Tj T* (several calculations, a named constant is clearer and safer than repeatedly writing 550.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 362.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (7.2 Choosing a type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 328.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Choose a type that represents the intended value. For a percentage that may contain decimals, a floating-point type) Tj T* (is more suitable than int. A value such as 50.0 is a double literal by default; 50.0f is a float literal.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 302.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (7.3 const versus a variable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 268.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A normal variable can be assigned a new value when the program needs to update it. A const object is intended to) Tj T* (remain fixed after initialization. Do not mark something const if the program must change it later.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 232.3661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (8. Literals) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 196.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A literal is a value written directly in source code. In int age = 16;, the name age identifies the variable, while 16 is the) Tj T* (literal used to initialize it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 64.36614 cm
+q
+.858824 .917647 .996078 rg
+n 0 126 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Typical type / meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Example) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Integer literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (int age = 16;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (99.5f) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Float literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (float price = 99.5f;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (99.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Double literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (double price = 99.5;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL ('A') Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Character literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (char grade = 'A';) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL ("Saim") Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (String literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (string name = "Saim";) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 126 m 481.2283 126 l S
+n 0 0 m 0 126 l S
+n 481.2283 0 m 481.2283 126 l S
+n 0 0 m 481.2283 0 l S
+n 0 105 m 481.2283 105 l S
+n 0 84 m 481.2283 84 l S
+n 0 63 m 481.2283 63 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 0 m 160.4094 126 l S
+n 320.8189 0 m 320.8189 126 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+31 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+33 0 obj
+<<
+/Contents 34 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 35 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 36 0 R ]
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 8044
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 7) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 742.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 42 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Typical type / meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Example) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true / false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Boolean literals) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (bool passed = true;) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 42 m 481.2283 42 l S
+n 0 21 m 0 42 l S
+n 0 0 m 0 21 l S
+n 481.2283 21 m 481.2283 42 l S
+n 481.2283 0 m 481.2283 21 l S
+n 0 0 m 481.2283 0 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 21 m 160.4094 42 l S
+n 320.8189 21 m 320.8189 42 l S
+n 160.4094 0 m 160.4094 21 l S
+n 320.8189 0 m 320.8189 21 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 735.8661 cm
+Q
+q
+1 0 0 1 57.02362 701.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A string literal is text enclosed in double quotes. A character literal is written with single quotes and represents a) Tj T* (character value. A char is not the same thing as a string containing one character.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 675.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (8.1 Literal suffixes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 641.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL -0.073079 Tw (The f or F suffix on a floating-point literal makes it a float literal. Without that suffix, a decimal floating-point literal such) Tj T* 0 Tw (as 3.14 has type double by default.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 584.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 43.8 Tm /F3 7.7 Tf 10.3 TL (float voltage = 3.3f;) Tj T* (double preciseValue = 3.1415926535;) Tj T* (char initial = 'S';) Tj T* (string owner = "Saim";) Tj T* (bool connected = false;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 548.3661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (9. Fundamental and commonly used data types) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 512.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A data type describes the kind of value an object can hold and influences the operations that can be performed on it.) Tj T* (Choosing an appropriate type helps the program represent information correctly.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 326.3661 cm
+q
+.858824 .917647 .996078 rg
+n 0 180 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 164 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 164 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (What it represents) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 164 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Example) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 143 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (int) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 143 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Whole-number values) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 143 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (int count = 12;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 122 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (float) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Floating-point values with typically less) Tj T* (precision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 122 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (float voltage = 3.3f;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (double) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL -0.021638 Tw (Floating-point values with typically greater) Tj T* 0 Tw (precision than float) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (double pi = 3.1415926535;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (char) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A character value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (char grade = 'A';) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (bool) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A logical true/false value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (bool active = true;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 16 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (string) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (A sequence of characters) Tj T* (\(standard-library type\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 16 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (string name = "Saim";) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 180 m 481.2283 180 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 180 l S
+n 481.2283 0 m 481.2283 180 l S
+n 0 159 m 481.2283 159 l S
+n 0 138 m 481.2283 138 l S
+n 0 106 m 481.2283 106 l S
+n 0 74 m 481.2283 74 l S
+n 0 53 m 481.2283 53 l S
+n 0 32 m 481.2283 32 l S
+n 160.4094 0 m 160.4094 180 l S
+n 320.8189 0 m 320.8189 180 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 319.3661 cm
+Q
+q
+1 0 0 1 57.02362 293.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (9.1 int) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 245.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (int is an integer type. It is suitable for counts, ages, marks expressed as whole numbers, and many other values that) Tj T* (do not need a fractional part. The exact width of int is implementation-dependent, although 32-bit int is common on) Tj T* (modern systems.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 219.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (9.2 float and double) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 157.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46.7 Tm /F1 9.3 Tf 14 TL (float and double are floating-point types. They can represent fractional values, but many decimal fractions cannot be) Tj T* (represented exactly in binary floating-point. double typically provides more precision and range than float, while float) Tj T* (can use less memory on many systems. For calculations where precision is critical, the choice of representation) Tj T* (requires more care.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 131.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (9.3 char) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 97.36614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (char represents a character-sized value. Character literals use single quotes, for example 'A'. On common systems,) Tj T* (char occupies one byte. A byte is the smallest addressable unit of storage in C++; it is commonly eight bits.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 71.36614 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (9.4 bool) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+35 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+36 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+37 0 obj
+<<
+/Contents 38 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 39 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 40 0 R ]
+/Parent 2 0 R
+>>
+endobj
+38 0 obj
+<<
+/Length 5270
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 8) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 742.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (bool represents a logical state: true or false. It is useful for questions that have two possible answers, such as) Tj T* -0.08175 Tw (whether a sensor is active or whether a student passed. When printed with ordinary cout settings, true is displayed as) Tj T* 0 Tw (1 and false as 0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 716.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (9.5 string) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 682.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (std::string represents a sequence of characters. To use it, include the string header. The iostream header is not a) Tj T* (substitute for explicitly including every standard-library facility a program uses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 584.1661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 85 Tm /F3 7.7 Tf 10.3 TL (#include <iostream>) Tj T* (#include <string>) Tj T* (using namespace std;) Tj T*  T* (int main\(\) {) Tj T* (    string studentName = "Saim Rauf";) Tj T* (    cout << studentName << endl;) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 548.1661 cm
+q
+.576471 .772549 .992157 RG
+.6 w
+.937255 .964706 1 rg
+n -7 -7 495.2283 42 re B*
+Q
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Practical rule:) Tj /F1 9.2 Tf ( Select a type based on the meaning and range of the data, not merely because one type seems) Tj T* (familiar. A count may be int; a measured voltage may need a floating-point type; a yes/no state is naturally bool.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 512.1661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (10. Uninitialized variables and indeterminate values) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 490.1661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (A local variable declared without an initializer does not automatically receive a predictable value. For example:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 463.5661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 12.9 Tm /F3 7.7 Tf 10.3 TL (int score;) Tj T* (cout << score; // Do not do this) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 413.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (For a local automatic variable such as score, its value is indeterminate. Reading it before assigning a valid value is) Tj T* (not safe and can lead to undefined behavior in ordinary cases. It is incorrect to promise that the program will print) Tj T* (zero, an empty value or a particular random number.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 387.5661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (10.1 Safe initialization) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 351.6661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 23.2 Tm /F3 7.7 Tf 10.3 TL (int score = 0;) Tj T* (score = 85;) Tj T* (cout << score;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 315.6661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (The variable is initialized to zero and later assigned 85. Another safe pattern is to initialize it directly with the value) Tj T* (that is already known.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 289.6661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (10.2 Why this matters in embedded programming) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 241.6661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (A program that uses an uninitialized variable to make a hardware decision could behave unpredictably. For example,) Tj T* (a control decision based on an uninitialized threshold or sensor-state variable is not reliable. Initialize program state) Tj T* (deliberately.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 205.6661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (11. The sizeof operator and bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 169.6661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL -0.114033 Tw (sizeof is a C++ operator that gives the size, in bytes, of a type or object. Its result has type size_t, an unsigned integer) Tj T* 0 Tw (type used for sizes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 143.6661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (11.1 sizeof a type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 128.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (cout << sizeof\(int\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 106.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (This asks for the size of the int type on the system compiling the program.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 80.36614 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (11.2 sizeof an object) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 65.06614 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (int age = 16;) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+39 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+40 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+41 0 obj
+<<
+/Contents 42 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 43 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 44 0 R ]
+/Parent 2 0 R
+>>
+endobj
+42 0 obj
+<<
+/Length 5162
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 9) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 774.5661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (cout << sizeof\(age\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 752.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (This asks for the size of the object age. Since age has type int, the result is the size of an int on that implementation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 726.5661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (11.3 Common example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 618.5661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 95.3 Tm /F3 7.7 Tf 10.3 TL (#include <iostream>) Tj T* (using namespace std;) Tj T*  T* (int main\(\) {) Tj T* (    cout << "int: " << sizeof\(int\) << " bytes" << endl;) Tj T* (    cout << "float: " << sizeof\(float\) << " bytes" << endl;) Tj T* (    cout << "double: " << sizeof\(double\) << " bytes" << endl;) Tj T* (    cout << "char: " << sizeof\(char\) << " byte" << endl;) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 568.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL -0.044569 Tw (Common results are int = 4 bytes, float = 4 bytes, double = 8 bytes and char = 1 byte. These are typical, not universal) Tj T* 0 Tw (guarantees for every implementation. sizeof\(char\) is always 1 because the unit of sizeof is the C++ byte; a C++ byte) Tj T* (is at least 8 bits.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 542.5661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (11.4 Bits and bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 494.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (A bit is a binary digit that can represent 0 or 1. A byte is a group of bits and is the unit used by sizeof. On nearly all) Tj T* -0.108671 Tw (modern platforms a byte contains 8 bits. For example, if sizeof\(int\) reports 4, that means the object occupies four C++) Tj T* 0 Tw (bytes on that platform.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 468.5661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (11.5 sizeof does not report the value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 434.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (sizeof\(age\) does not tell you that age contains 16. It tells you the size of the object in memory. The value and the) Tj T* (object's storage size are different ideas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 398.5661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (12. Type conversion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 362.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Type conversion changes a value from one type to another. Conversions can happen automatically or because the) Tj T* (programmer explicitly requests them. The result depends on the source type, destination type and conversion rules.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 336.5661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (12.1 Implicit conversion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 302.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (An implicit conversion is performed automatically by the language when a context requires a different type and the) Tj T* (conversion is permitted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 255.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F3 7.7 Tf 10.3 TL (int wholeNumber = 16;) Tj T* (double decimalNumber = wholeNumber;) Tj T*  T* (cout << decimalNumber;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 219.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (The integer value is converted to double. The displayed result is commonly 16 or 16.0 depending on output) Tj T* (formatting. The important point is that the destination object has type double.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 193.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (12.2 Explicit conversion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 173.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (An explicit conversion is requested by the programmer. One older C-style form is \(type\)value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 126.1661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F3 7.7 Tf 10.3 TL (double price = 99.99;) Tj T* (int wholePrice = \(int\)price;) Tj T*  T* (cout << wholePrice;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 90.16614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (The fractional part is discarded, producing 99. This conversion does not round to the nearest integer. It truncates the) Tj T* (fractional part toward zero.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 64.16614 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (12.3 Integer division) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+43 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+44 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/Contents 46 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 47 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 48 0 R ]
+/Parent 2 0 R
+>>
+endobj
+46 0 obj
+<<
+/Length 5889
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 10) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 770.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (When both operands of / are integers, integer division is performed. The fractional part is discarded.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 713.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 43.8 Tm /F3 7.7 Tf 10.3 TL (int a = 5;) Tj T* (int b = 2;) Tj T*  T* (cout << a / b << endl;          // 2) Tj T* (cout << \(double\)a / b << endl;  // 2.5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 677.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (In the second expression, a is converted to double before division. The usual arithmetic conversions then make the) Tj T* (division floating-point.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 651.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (12.4 Conversion is not automatically an increase in accuracy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 603.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (Converting an int to double can represent the integer value in a floating-point type, but writing a cast does not) Tj T* (magically make the original information more accurate. Converting a double such as 99.99 to int loses its fractional) Tj T* (part. Always ask what information might be lost.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 577.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (12.5 Conversion functions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 469.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 95.3 Tm /F3 7.7 Tf 10.3 TL (#include <iostream>) Tj T* (#include <string>) Tj T* (using namespace std;) Tj T*  T* (int main\(\) {) Tj T* (    string numberText = "123";) Tj T* (    int number = stoi\(numberText\);) Tj T* (    cout << number + 1;) Tj T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 433.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (stoi is a standard-library function that converts a suitable numeric string to int. It is not the same syntax as a cast.) Tj T* (Conversion functions can report errors if the string does not contain a valid integer representation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 407.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (12.6 Modern cast syntax) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 359.3661 cm
+q
+BT 1 0 0 1 0 32.7 Tm -0.10169 Tw 14 TL /F1 9.3 Tf 0 0 0 rg (C++ also provides named casts, including static_cast. For example, static_cast) Tj (\(a\) explicitly converts a to double. This) Tj T* 0 Tw (is generally preferred over C-style casts in modern C++ because it makes the intended conversion clearer. It is) Tj T* (included here as a reference; the first examples in the lessons used the simpler \(double\)a form.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 343.0661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (double result = static_cast<double>\(5\) / 2;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 307.0661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (13. Operators: overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 271.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (An operator is a symbol or token that tells C++ to perform an operation. The values an operator works on are called) Tj T* (operands. In 10 + 5, the plus sign is the operator and 10 and 5 are operands.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 245.0661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (13.1 Unary and binary operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 225.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (A unary operator works with one operand. A binary operator works with two operands.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 177.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F3 7.7 Tf 10.3 TL (int count = 5;) Tj T* (count++;              // ++ has one operand: count) Tj T*  T* (int total = 10 + 5;   // + has two operands: 10 and 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 141.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (The same symbol can have different roles depending on how it is used. For example, + is binary when adding two) Tj T* (values, while unary + can be applied to one numeric expression.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 115.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (13.2 Operator categories) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 68.86614 cm
+q
+.858824 .917647 .996078 rg
+n 0 42 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Examples) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Arithmetic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Mathematical calculations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (+ - * / %) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 42 m 481.2283 42 l S
+n 0 0 m 0 42 l S
+n 481.2283 0 m 481.2283 42 l S
+n 0 0 m 481.2283 0 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 0 m 160.4094 42 l S
+n 320.8189 0 m 320.8189 42 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+47 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+48 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/Contents 50 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 51 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 52 0 R ]
+/Parent 2 0 R
+>>
+endobj
+50 0 obj
+<<
+/Length 11062
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 11) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 700.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 84 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Examples) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Relational) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Compare two values) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 47 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (== != > < >= <) Tj (=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Assignment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Store or update a value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (= += -= *= /=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Logical) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Combine or reverse conditions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (&) Tj (& || !) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 84 m 481.2283 84 l S
+n 0 63 m 0 84 l S
+n 0 0 m 0 63 l S
+n 481.2283 63 m 481.2283 84 l S
+n 481.2283 0 m 481.2283 63 l S
+n 0 0 m 481.2283 0 l S
+n 0 63 m 481.2283 63 l S
+n 160.4094 63 m 160.4094 84 l S
+n 320.8189 63 m 320.8189 84 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 0 m 160.4094 63 l S
+n 320.8189 0 m 320.8189 63 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 693.8661 cm
+Q
+q
+1 0 0 1 57.02362 657.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (14. Arithmetic operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 523.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 126 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Operator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126.3071 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.9213 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Result) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (+) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126.3071 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Addition) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (10 + 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.9213 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (-) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126.3071 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Subtraction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (10 - 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.9213 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (*) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126.3071 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Multiplication) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (10 * 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.9213 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (30) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (/) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126.3071 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Division) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (10 / 3 \(integers\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.9213 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126.3071 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Remainder) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (10 % 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 366.9213 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (1) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 126 m 481.2283 126 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 126 l S
+n 481.2283 0 m 481.2283 126 l S
+n 0 105 m 481.2283 105 l S
+n 0 84 m 481.2283 84 l S
+n 0 63 m 481.2283 63 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 120.3071 0 m 120.3071 126 l S
+n 240.6142 0 m 240.6142 126 l S
+n 360.9213 0 m 360.9213 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 516.8661 cm
+Q
+q
+1 0 0 1 57.02362 482.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL -0.000008 Tw (The remainder operator % gives the remainder after integer division. For example, 10 divided by 3 gives a quotient of) Tj T* 0 Tw (3 and a remainder of 1. The % operator is used with integer operands.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 456.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (14.1 Operator precedence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 408.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (When an expression contains multiple operators, precedence rules determine which operations are grouped first.) Tj T* (Multiplication, division and remainder have higher precedence than addition and subtraction. Operators with the) Tj T* (same precedence are generally evaluated according to associativity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 382.2661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 12.9 Tm /F3 7.7 Tf 10.3 TL (int result = 5 + 2 * 3;) Tj T* (cout << result; // 11) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 360.2661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL -0.088136 Tw (Multiplication is grouped before addition: 2 * 3 is 6, then 5 + 6 is 11. Parentheses make the intended grouping explicit.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 57.02362 343.9661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (int result = \(5 + 2\) * 3; // 21) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 307.9661 cm
+q
+.576471 .772549 .992157 RG
+.6 w
+.937255 .964706 1 rg
+n -7 -7 495.2283 42 re B*
+Q
+q
+BT 1 0 0 1 0 18.8 Tm 14 TL /F2 9.2 Tf 0 0 0 rg (Exam habit:) Tj /F1 9.2 Tf ( When tracing an expression, do not simply calculate from left to right. Check parentheses and operator) Tj T* (precedence first.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 271.9661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (15. Relational operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 249.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (Relational operators compare two values. The result of a comparison is a Boolean value: true or false.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 96.96614 cm
+q
+.858824 .917647 .996078 rg
+n 0 147 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 131 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Operator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 131 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Question it asks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 131 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Example) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (==) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Are the values equal?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (age == 16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (!=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Are the values different?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (age != 16) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (>) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Is the left value greater?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (marks > 50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (<) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Is the left value smaller?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 47 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (marks < 50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (>=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Is the left value greater than or equal?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (marks >= 50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (<) Tj (=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Is the left value smaller than or equal?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (marks <) Tj (= 50) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 147 m 481.2283 147 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 147 l S
+n 481.2283 0 m 481.2283 147 l S
+n 0 126 m 481.2283 126 l S
+n 0 105 m 481.2283 105 l S
+n 0 84 m 481.2283 84 l S
+n 0 63 m 481.2283 63 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 0 m 160.4094 147 l S
+n 320.8189 0 m 320.8189 147 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 89.96614 cm
+Q
+q
+1 0 0 1 57.02362 76.66614 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (int marks = 72;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 58.36614 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (bool passed = marks >= 50;) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+51 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+52 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/Contents 54 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 55 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 56 0 R ]
+/Parent 2 0 R
+>>
+endobj
+54 0 obj
+<<
+/Length 8177
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 12) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 774.5661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.6 Tm /F3 7.7 Tf 10.3 TL (cout << passed;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 752.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (The comparison marks >= 50 is true, so passed becomes true. With default cout formatting, it prints 1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 726.5661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (15.1 Assignment versus equality) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 692.5661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A frequent beginner mistake is confusing = with ==. The single equals sign assigns a value. The double equals sign) Tj T* (compares values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 665.9661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 12.9 Tm /F3 7.7 Tf 10.3 TL (int age = 16;          // Assignment) Tj T* (bool isSixteen = age == 16; // Comparison) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 629.9661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (16. Assignment operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 593.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (The assignment operator stores a value in an object. Compound assignment operators combine an operation with) Tj T* (assignment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 440.9661 cm
+q
+.858824 .917647 .996078 rg
+n 0 147 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 131 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Operator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 131 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 131 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Equivalent form) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Assign) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 110 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (a = 10;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (+=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Add then assign) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (a += 5; means a = a + 5;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (-=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Subtract then assign) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (a -= 5; means a = a - 5;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (*=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Multiply then assign) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (a *= 5; means a = a * 5;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (/=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Divide then assign) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (a /= 5; means a = a / 5;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (%=) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Remainder then assign) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (a %= 5; means a = a % 5;) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 147 m 481.2283 147 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 147 l S
+n 481.2283 0 m 481.2283 147 l S
+n 0 126 m 481.2283 126 l S
+n 0 105 m 481.2283 105 l S
+n 0 84 m 481.2283 84 l S
+n 0 63 m 481.2283 63 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 0 m 160.4094 147 l S
+n 320.8189 0 m 320.8189 147 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 433.9661 cm
+Q
+q
+1 0 0 1 57.02362 389.7661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F3 7.7 Tf 10.3 TL (int salary = 30000;) Tj T* (salary += 5000;) Tj T*  T* (cout << salary; // 35000) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 353.7661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (The compound assignment changes the existing value. It is especially useful when repeatedly updating a running) Tj T* (total, counter or measurement.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 317.7661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (17. Logical operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 281.7661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Logical operators work with Boolean expressions. They are commonly used when a decision depends on more than) Tj T* (one condition.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 255.7661 cm
+q
+BT 1 0 0 1 0 3.5 Tm 16 TL /F2 12.5 Tf .141176 .321569 .478431 rg (17.1 AND: &) Tj (&) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 235.7661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (AND is true only when both operands are true. It is useful when every requirement must be satisfied.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 124.7661 cm
+q
+.858824 .917647 .996078 rg
+n 0 105 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (B) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 89 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (A &) Tj (& B) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 105 m 481.2283 105 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 105 l S
+n 481.2283 0 m 481.2283 105 l S
+n 0 84 m 481.2283 84 l S
+n 0 63 m 481.2283 63 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 0 m 160.4094 105 l S
+n 320.8189 0 m 320.8189 105 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 117.7661 cm
+Q
+q
+1 0 0 1 57.02362 73.56614 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F3 7.7 Tf 10.3 TL (int age = 20;) Tj T* (bool hasID = true;) Tj T*  T* (bool canEnter = \(age >= 18\) && hasID;) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+55 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+56 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+57 0 obj
+<<
+/Contents 58 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 59 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 60 0 R ]
+/Parent 2 0 R
+>>
+endobj
+58 0 obj
+<<
+/Length 6685
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 13) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 770.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (canEnter is true only if the age condition is true and hasID is true.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (17.2 OR: ||) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 710.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (OR is true when at least one operand is true. It is useful when either of two alternatives is acceptable. This operator) Tj T* (was identified in the lessons but has not yet been practised in depth.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 599.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 105 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (B) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 89 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A || B) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 68 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (false) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 166.4094 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 0 0 1 326.8189 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (true) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 105 m 481.2283 105 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 105 l S
+n 481.2283 0 m 481.2283 105 l S
+n 0 84 m 481.2283 84 l S
+n 0 63 m 481.2283 63 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 160.4094 0 m 160.4094 105 l S
+n 320.8189 0 m 320.8189 105 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 592.8661 cm
+Q
+q
+1 0 0 1 57.02362 566.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (17.3 NOT: !) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 532.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (NOT reverses a Boolean value or Boolean expression. If an expression is true, its negation is false; if it is false, its) Tj T* (negation is true.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 495.9661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 23.2 Tm /F3 7.7 Tf 10.3 TL (bool isRaining = true;) Tj T*  T* (cout << !isRaining; // 0) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 473.9661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (The expression !isRaining evaluates to false. It does not change the stored value of isRaining.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 447.9661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (17.4 Combining logical and relational operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 412.0661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 23.2 Tm /F3 7.7 Tf 10.3 TL (int temperature = 25;) Tj T*  T* (bool comfortable = \(temperature >= 18\) && \(temperature <= 28\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 376.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Each comparison produces a Boolean result. AND combines those results. Parentheses make the two comparisons) Tj T* (easier to read.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 350.0661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (17.5 Short-circuit evaluation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 302.0661 cm
+q
+BT 1 0 0 1 0 32.7 Tm 14 TL /F1 9.3 Tf 0 0 0 rg (C++ evaluates &) Tj (& and || using short-circuit rules. For A &) Tj (& B, if A is false, the whole result must be false, so B may) Tj T* (not be evaluated. For A || B, if A is true, the whole result must be true, so B may not be evaluated. This matters when) Tj T* (the second expression has a side effect or depends on something that must be checked first.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 266.0661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (18. Ternary conditional operator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 230.0661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (The conditional operator ?: is a compact expression that chooses one of two results based on a condition. Its general) Tj T* (form is condition ? expressionIfTrue : expressionIfFalse.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 182.8661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F3 7.7 Tf 10.3 TL (int marks = 72;) Tj T*  T* (string status = \(marks >= 50\) ? "Pass" : "Fail";) Tj T* (cout << status;) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 146.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (If marks >= 50 is true, the first result is selected. Otherwise, the second result is selected. The ternary operator is an) Tj T* (expression, not a replacement for every if/else statement. More detailed conditional statements are a future topic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 110.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (19. Guided example: Student scholarship calculator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 60.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (The program below combines several concepts already introduced. It uses fixed sample data, adds subject marks,) Tj T* (calculates a percentage and displays a status. It is a demonstration of variables, constants, arithmetic, floating-point) Tj T* (division, output and the ternary operator.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+59 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+60 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+61 0 obj
+<<
+/Contents 62 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 63 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 64 0 R ]
+/Parent 2 0 R
+>>
+endobj
+62 0 obj
+<<
+/Length 4168
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 14) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 321.3661 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 455.8 Tm /F3 7.7 Tf 10.3 TL (#include <iostream>) Tj T* (#include <string>) Tj T* (using namespace std;) Tj T*  T* (int main\(\) {) Tj T* (    const int maximumMarks = 550;) Tj T* (    const float scholarshipThreshold = 80.0f;) Tj T* (    const float passThreshold = 50.0f;) Tj T*  T* (    string studentName = "Saim Rauf";) Tj T* (    int studentAge = 16;) Tj T* (    int rollNumber = 123445;) Tj T*  T* (    int physicsMarks = 80;) Tj T* (    int chemistryMarks = 75;) Tj T* (    int mathematicsMarks = 90;) Tj T* (    int computerMarks = 85;) Tj T* (    int pakStudiesMarks = 70;) Tj T* (    int islamiatMarks = 75;) Tj T* (    int englishMarks = 75;) Tj T*  T* (    int totalMarks = physicsMarks + chemistryMarks) Tj T* (                   + mathematicsMarks + computerMarks) Tj T* (                   + pakStudiesMarks + islamiatMarks) Tj T* (                   + englishMarks;) Tj T*  T* (    float percentage = \(totalMarks / 550.0f\) * 100;) Tj T*  T* (    cout << "Student: " << studentName << endl;) Tj T* (    cout << "Age: " << studentAge << endl;) Tj T* (    cout << "Roll number: " << rollNumber << endl;) Tj T* (    cout << "Total obtained: " << totalMarks << endl;) Tj T* (    cout << "Percentage: " << percentage << "%" << endl;) Tj T*  T* (    cout << "Result: ") Tj T* (         << \(percentage >= passThreshold ? "Pass" : "Fail"\)) Tj T* (         << endl;) Tj T*  T* (    cout << "Scholarship: ") Tj T* (         << \(percentage >= scholarshipThreshold) Tj T* (             ? "Eligible" : "Not eligible"\)) Tj T* (         << endl;) Tj T*  T* (    return 0;) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 295.3661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (19.1 How to reason about this program) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 261.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (First, identify the fixed rules: maximumMarks, scholarshipThreshold and passThreshold. These are constants) Tj T* (because the program's rules should not accidentally change while the calculation runs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 227.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Next, identify the data: studentName, studentAge, rollNumber and each subject mark. These are variables because) Tj T* (they hold the information for the student.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 193.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Then calculate totalMarks by adding the subject values. The percentage formula divides the obtained marks by the) Tj T* (maximum marks and multiplies by 100. Using 550.0f ensures floating-point division rather than integer division.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 159.3661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (Finally, comparisons check whether the percentage meets the pass or scholarship threshold. The ternary operator) Tj T* (chooses the message to display.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 111.3661 cm
+q
+.576471 .772549 .992157 RG
+.6 w
+.937255 .964706 1 rg
+n -7 -7 495.2283 56 re B*
+Q
+q
+BT 1 0 0 1 0 32.8 Tm -0.021603 Tw 14 TL /F2 9.2 Tf 0 0 0 rg (Important correction for a real assignment:) Tj /F1 9.2 Tf ( The sum of the subject maximum marks must match maximumMarks. If) Tj T* 0 Tw (the actual total maximum is 550, the denominator should be 550. Do not choose a denominator just because it) Tj T* (appears in an example.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 75.36614 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (20. Common mistakes and how to avoid them) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+63 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+64 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/Contents 66 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 67 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 68 0 R ]
+/Parent 2 0 R
+>>
+endobj
+66 0 obj
+<<
+/Length 9111
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 15) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 541.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 243 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 227 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Mistake) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 227 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Why it is a problem / correction) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 206 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Using a variable before declaring it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 195 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (The compiler may not know the identifier. Declare it before use) Tj T* (in the relevant scope.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Reading an uninitialized local int) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Its value is indeterminate. Initialize it before reading.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Using = when you mean comparison) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Use == to compare values; = assigns a value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Expecting cout to add spaces) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 132 cm
+q
+BT 1 0 0 1 0 3 Tm 11 TL /F1 8 Tf .278431 .333333 .411765 rg (Add a literal space: cout <) Tj (< a <) Tj (< " " <) Tj (< b;) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Using int division for a percentage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Use floating-point arithmetic, such as obtained / 550.0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Assuming sizeof is the value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (sizeof reports storage size in bytes, not the stored value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 69 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Using double quotes for char) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 69 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Use 'A' for char and "A" for string.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 48 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Changing a const object) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (A const object cannot be assigned a new value after) Tj T* (initialization.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 16 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Ignoring precedence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Multiplication and division group before addition and subtraction;) Tj T* (use parentheses for clarity.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 243 m 481.2283 243 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 243 l S
+n 481.2283 0 m 481.2283 243 l S
+n 0 222 m 481.2283 222 l S
+n 0 190 m 481.2283 190 l S
+n 0 169 m 481.2283 169 l S
+n 0 148 m 481.2283 148 l S
+n 0 127 m 481.2283 127 l S
+n 0 106 m 481.2283 106 l S
+n 0 85 m 481.2283 85 l S
+n 0 64 m 481.2283 64 l S
+n 0 32 m 481.2283 32 l S
+n 240.6142 0 m 240.6142 243 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 534.8661 cm
+Q
+q
+1 0 0 1 57.02362 498.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (21. Revision checklist) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 476.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4.7 Tm /F1 9.3 Tf 14 TL (Use this checklist to decide whether you can explain the concepts without looking at the notes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 153.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 317 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 301 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Concept) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 301 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Can you explain it?) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 280 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (C++ program structure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 269 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (What main does, what the braces contain, and why a program) Tj T* (includes headers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 248 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (iostream and cout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 248 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (What the header provides and how output is sent to cout.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 227 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Comments and syntax) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 227 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (The difference between // and /* */, and why syntax matters.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 206 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Keywords and identifiers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 195 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Which words are reserved and what names the programmer) Tj T* (creates.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Variables) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Declaration, initialization, assignment and the role of a type.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Constants and literals) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Why const is used and how a literal differs from an identifier.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Data types) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (When int, float, double, char, bool and string are appropriate.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Uninitialized values) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Why a local variable should be initialized before being read.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (sizeof) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (How to ask for the size of a type or object, and what a byte) Tj T* (means.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Type conversion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Implicit versus explicit conversion and integer division.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Arithmetic, relational, assignment, unary, binary and logical) Tj T* (operators.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Ternary operator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (How a condition selects one of two expressions.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 317 m 481.2283 317 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 317 l S
+n 481.2283 0 m 481.2283 317 l S
+n 0 296 m 481.2283 296 l S
+n 0 264 m 481.2283 264 l S
+n 0 243 m 481.2283 243 l S
+n 0 222 m 481.2283 222 l S
+n 0 190 m 481.2283 190 l S
+n 0 169 m 481.2283 169 l S
+n 0 148 m 481.2283 148 l S
+n 0 127 m 481.2283 127 l S
+n 0 106 m 481.2283 106 l S
+n 0 74 m 481.2283 74 l S
+n 0 53 m 481.2283 53 l S
+n 0 21 m 481.2283 21 l S
+n 240.6142 0 m 240.6142 317 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 146.8661 cm
+Q
+q
+1 0 0 1 57.02362 110.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (22. Topics still to learn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 74.86614 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL -0.054413 Tw (The following are part of the broader beginner C++ path but have not yet been completed in the lessons. They should) Tj T* 0 Tw (be studied before or alongside the first ESP32 projects.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+67 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+68 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/Contents 70 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 71 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 72 0 R ]
+/Parent 2 0 R
+>>
+endobj
+70 0 obj
+<<
+/Length 9150
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 16) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Input and output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 605.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 158 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 142 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Topic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 142 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (What it will teach) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 121 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (cin) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 121 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Read typed input from the standard input stream.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 100 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (getline\(\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 100 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Read a full line of text, including spaces.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (cin.ignore\(\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Discard characters remaining in the input stream when needed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Reading a string after an integer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Understand how formatted input and line-based input interact.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (endl and \\\\n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Understand newline insertion and stream flushing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 16 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Escape sequences) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Represent special characters such as newline and tab inside) Tj T* (text.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 158 m 481.2283 158 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 158 l S
+n 481.2283 0 m 481.2283 158 l S
+n 0 137 m 481.2283 137 l S
+n 0 116 m 481.2283 116 l S
+n 0 95 m 481.2283 95 l S
+n 0 74 m 481.2283 74 l S
+n 0 53 m 481.2283 53 l S
+n 0 32 m 481.2283 32 l S
+n 240.6142 0 m 240.6142 158 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 598.8661 cm
+Q
+q
+1 0 0 1 57.02362 572.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Conditions, loops and functions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 430.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 137 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 121 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Topic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 121 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (What it will teach) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 100 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (if / else / else if) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 100 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Choose which block of code executes based on a condition.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (switch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Choose among multiple cases based on an expression.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (for / while / do-while) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Repeat a block of code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (break / continue) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Change the normal flow of a loop.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 16 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Functions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (Separate a program into reusable named blocks with inputs and) Tj T* (return values.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 137 m 481.2283 137 l S
+n 0 0 m 481.2283 0 l S
+n 0 0 m 0 137 l S
+n 481.2283 0 m 481.2283 137 l S
+n 0 116 m 481.2283 116 l S
+n 0 95 m 481.2283 95 l S
+n 0 74 m 481.2283 74 l S
+n 0 53 m 481.2283 53 l S
+n 0 32 m 481.2283 32 l S
+n 240.6142 0 m 240.6142 137 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 423.8661 cm
+Q
+q
+1 0 0 1 57.02362 397.8661 cm
+q
+.141176 .321569 .478431 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Suggested bridge to ESP32) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 349.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 32.7 Tm /F1 9.3 Tf 14 TL (After the core topics above, begin applying them on an ESP32. Start with a simple LED project, then read a button,) Tj T* (then read a sensor. Use variables to store readings, constants for pin numbers, arithmetic to convert readings,) Tj T* (conditions to make decisions, loops to repeat work, and functions to keep the program organized.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 315.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.7 Tm /F1 9.3 Tf 14 TL (A simulator such as Wokwi can help you practise before using a physical board. A simulator is useful, but real) Tj T* (hardware introduces practical details such as wiring, power, pin limitations and electrical safety.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 279.8661 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 17 Tf 22 TL (23. Mini glossary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 60.86614 cm
+q
+.858824 .917647 .996078 rg
+n 0 211 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 195 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Term) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 195 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Plain-language meaning) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Program) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A set of instructions written to make a computer perform a task.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Compiler) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Software that translates C++ source code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Header) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A file that makes declarations available to source code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Library) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Reusable code and facilities that programmers can use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Namespace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 79 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (A named scope that groups identifiers and helps prevent naming) Tj T* (conflicts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Variable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 47 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (A named object whose value can be used and, when allowed,) Tj T* (changed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Identifier) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A name given to a program element.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Keyword) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A reserved word with a language-defined meaning.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 211 m 481.2283 211 l S
+n 0 0 m 0 211 l S
+n 481.2283 0 m 481.2283 211 l S
+n 0 0 m 481.2283 0 l S
+n 0 190 m 481.2283 190 l S
+n 0 169 m 481.2283 169 l S
+n 0 148 m 481.2283 148 l S
+n 0 127 m 481.2283 127 l S
+n 0 106 m 481.2283 106 l S
+n 0 74 m 481.2283 74 l S
+n 0 42 m 481.2283 42 l S
+n 0 21 m 481.2283 21 l S
+n 240.6142 0 m 240.6142 211 l S
+Q
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+71 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+72 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/Contents 74 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 75 0 R
+/F2 8 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ 76 0 R ]
+/Parent 2 0 R
+>>
+endobj
+74 0 obj
+<<
+/Length 4188
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (C++ Fundamentals | Deep Study Notes) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 17) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 552.8661 cm
+q
+.858824 .917647 .996078 rg
+n 0 232 481.2283 -21 re f*
+.090196 .145098 .329412 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 216 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Term) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 216 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Plain-language meaning) Tj T* ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 195 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Literal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 195 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A value written directly in source code.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Operand) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 174 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A value or expression on which an operator acts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Operator) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 153 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A symbol or token that performs an operation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Type conversion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 132 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Changing a value from one type to another.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Boolean) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 111 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (A logical value that is either true or false.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Byte) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 90 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (The storage unit reported by sizeof.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 69 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Microcontroller) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 58 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (A compact computer designed to control or monitor electronic) Tj T* (systems.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 37 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (GPIO) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 26 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 14 Tm /F1 8 Tf 11 TL (General-purpose input/output pins used to interface with) Tj T* (external hardware.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Firmware) Tj T* ET
+Q
+Q
+q
+1 0 0 1 246.6142 5 cm
+q
+.278431 .333333 .411765 rg
+BT 1 0 0 1 0 3 Tm /F1 8 Tf 11 TL (Software programmed into an embedded device.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.796078 .835294 .882353 RG
+.35 w
+n 0 232 m 481.2283 232 l S
+n 0 211 m 0 232 l S
+n 0 0 m 0 211 l S
+n 481.2283 211 m 481.2283 232 l S
+n 481.2283 0 m 481.2283 211 l S
+n 0 0 m 481.2283 0 l S
+n 0 211 m 481.2283 211 l S
+n 240.6142 211 m 240.6142 232 l S
+n 0 190 m 481.2283 190 l S
+n 0 169 m 481.2283 169 l S
+n 0 148 m 481.2283 148 l S
+n 0 127 m 481.2283 127 l S
+n 0 106 m 481.2283 106 l S
+n 0 85 m 481.2283 85 l S
+n 0 53 m 481.2283 53 l S
+n 0 21 m 481.2283 21 l S
+n 240.6142 0 m 240.6142 211 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 545.8661 cm
+Q
+q
+1 0 0 1 57.02362 537.8661 cm
+Q
+q
+1 0 0 1 57.02362 503.8661 cm
+q
+BT 1 0 0 1 0 18.7 Tm 14 TL /F2 9.3 Tf 0 0 0 rg (End of notes.) Tj /F1 9.3 Tf ( Keep this document as a reference. The next lesson should begin with keyboard input using cin, then) Tj T* (progress through the remaining C++ fundamentals before applying them to ESP32.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+51.02362 39.68504 m
+544.252 39.68504 l
+S
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.380392 0.454902 rg
+BT
+1 0 0 1 51.02362 25.51181 Tm
+(C\053\053 FUNDAMENTALS) Tj
+T*
+ET
+0.141176 0.341176 0.65098 rg
+BT
+1 0 0 1 496.244 25.51181 Tm
+(saimrauf\056com) Tj
+T*
+ET
+Q
+
+
+endstream
+endobj
+75 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+76 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057saimrauf\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 476.2205 17.00787 544.252 34.01575 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+xref
+0 77
+0000000000 65535 f 
+0000000015 00000 n 
+0000000288 00000 n 
+0000000460 00000 n 
+0000000509 00000 n 
+0000000789 00000 n 
+0000003276 00000 n 
+0000003383 00000 n 
+0000003490 00000 n 
+0000003602 00000 n 
+0000003714 00000 n 
+0000003820 00000 n 
+0000004004 00000 n 
+0000004188 00000 n 
+0000004452 00000 n 
+0000011192 00000 n 
+0000011300 00000 n 
+0000011484 00000 n 
+0000011748 00000 n 
+0000018469 00000 n 
+0000018577 00000 n 
+0000018761 00000 n 
+0000019025 00000 n 
+0000024581 00000 n 
+0000024689 00000 n 
+0000024873 00000 n 
+0000025137 00000 n 
+0000031668 00000 n 
+0000031776 00000 n 
+0000031960 00000 n 
+0000032224 00000 n 
+0000039681 00000 n 
+0000039789 00000 n 
+0000039973 00000 n 
+0000040237 00000 n 
+0000048334 00000 n 
+0000048442 00000 n 
+0000048626 00000 n 
+0000048890 00000 n 
+0000054213 00000 n 
+0000054321 00000 n 
+0000054505 00000 n 
+0000054769 00000 n 
+0000059984 00000 n 
+0000060092 00000 n 
+0000060276 00000 n 
+0000060540 00000 n 
+0000066482 00000 n 
+0000066590 00000 n 
+0000066774 00000 n 
+0000067038 00000 n 
+0000078154 00000 n 
+0000078262 00000 n 
+0000078446 00000 n 
+0000078710 00000 n 
+0000086940 00000 n 
+0000087048 00000 n 
+0000087232 00000 n 
+0000087496 00000 n 
+0000094234 00000 n 
+0000094342 00000 n 
+0000094526 00000 n 
+0000094790 00000 n 
+0000099011 00000 n 
+0000099119 00000 n 
+0000099303 00000 n 
+0000099567 00000 n 
+0000108731 00000 n 
+0000108839 00000 n 
+0000109023 00000 n 
+0000109287 00000 n 
+0000118490 00000 n 
+0000118598 00000 n 
+0000118782 00000 n 
+0000119046 00000 n 
+0000123287 00000 n 
+0000123395 00000 n 
+trailer
+<<
+/Size 77
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+123579
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [78 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 78 0 R] >> >> >>
+endobj
+77 0 obj
+<< /Length 24288 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^‡jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^∫jumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:63483256-ffa7-4dea-910b-479f5ccc66d0   ™jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    Ècbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnamejgpt-6-minigversionjgpt-6-minidwhenx2026-12-27T06:45:11.255528ZrallActionsIncludedÙ   ¶jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    vcbor•jexclusionsÅ¢estart ÈÎflength^‡dnamenjumbf manifestcalgfsha256dhashX ≈|Ì…≠–∏π%hB‰”$é3π™ŒÊ™…ÌÎ≈£cpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:42d41835-e7cd-4657-a532-9435157866eatclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:63483256-ffa7-4dea-910b-479f5ccc66d0/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ˚§@v…Å≈ÏZì˜í>+v—),À7%ï0ËΩB®^¢q¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX §BU —Á0∞ºÖ ‰TΩqΩJkÂ÷‰Ûµ£’Cª‚fhdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYã0Çá	*ÜHÜ˜†Çx0Çt10	`ÜHe 0Åá*ÜHÜ˜	†xv0t
++Éø0010	`ÜHe  q™Äéß]¡ñ9óÌó∏»[dÚ:ÃyU¿¢™FH¢˚ß	 ™Ruı»[20261227064515.887861Z0Ä≈Üf–√3á†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" 3GŒ<x©Jäõ†±3®9πÇ<ık±√B‚pÈx÷0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄZ∫ï‰9i"√1Bw&«Oêvp’Qπ?UPkr˝¿˘ñ°¡¸b¯≤ì·∂ì’:ËwZ¥◊‘†¨û{:Óı∏UD™0ü	˚ÅŸü<qØcXX¡y}∑¡£xDc.*m8/j˛uí∆¯‡ê›hòz0zÒl›ÓÇ“w}…Éá˛ê*¢·a(˚¡‡ÀLìd√Giò≥®ª≠ˆî%°ÌÒØÌ∂@p¸ pÇÂ∞oƒYuŸs„¢˚o ßØV”/dƒà*ò@¯∫dvw¡˘õßÎ◊eﬂG$¬Ú£∂Æß‘ÿuÿoÊ.Î"¡kebô G∆^Dä∫ù<kX˘‹{πF§æªhﬁ—(Q5‚À (‘Â⁄µ§$k∫î¯hÅæ¢xd;Ìñç™qti ∑±ΩR2õ®‹ìºê∆)¥ÒÌRÎ`rÇÕ€≥S≥SÊªµë+Ù_“6IO‚áBùõl'∂;1∞!‚OTê7Ô5 îÿ∆âéc3£æã0!oWõÖãY56ˇ‰DX˘ƒ7±erVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢-“Ä3óç∂û¸∏5A“§:÷20261226170758Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261226170758Z†20270102170757Z°"0 0	+020161228170758Z°#0!0	+0#–∏rÙ’◊¢iº‘ïH‡R0	*ÜHÜ˜ ÇÅ XXM¸*V(õÛ)†Oâ1€‹	Ì‘r˝bÆ1ÉY©(€y¶ƒ ⁄–;£zÙ÷©“x≈ËôAVﬂÒß∫ª≠ŸÖdmö`¯I?ﬂ%é
+†‘ﬁ·/≤.¶ 8^Ÿf;OÁ≤Nûô;ê(µÏ∫Q&µu5ÕÕR
+RïùD\s≈!gÛFùY˚P≥CSf∞Ï≤5Úá X´vWSa¢ï∫¯ÙÀ$<F8˘/7îkÓëˇ—®x"»®usª÷µ3\zÏávB0√y¬%¶,ÔUkÎåñuîøtkú.ßæ£.á«øYd9«‰>en()Ø(ovÈO∞ÓAL™‰aJaAÄÙ@éLvı©N@ïBíèÆ
+¨ﬂÿ˝mç;´»ÙIVbÂJ?2z⁄å{ÙΩçÿ∫Ω $Gn(9a∆«L•]æE\˘,Ã8’{>ı†símºËö™æn!åz4ˆ§?,G˘ßM3„Œ˜À~‡2@ÒêùÄ[r+¨4r≈Ú†Ç10Ç-0Ç)0Ç†S!22y[<W3◊;]0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111800Z271104111759Z0M10	UUS10U
+SSL Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ∫#è05p!"ﬁ-3•.h€ﬁXB´8;˛Õæ9÷åo¿ÆsXè•vÃqmÔL»/”†|lH)Aƒ§y«êæÖ∆ZztOÓ0[õ:í›ïCÊü¨›6çú ïàäÜ:Âœ£Jˆ8µíˆï[”rç`\F∞˘˘¥€,8’é  0QÂ¢ìã¯,êÒ{å’é`ÏHÏŒ£/≠¥àcgˇΩn*Ó´Dk–x•-y„˛£4 ‡îÚ/:jXf˚J◊›vù≤ﬁy‰™√à`6OqÂêÂZ/^•DïÒ§!fmSªÿv. ·‘a⁄™»¬∏ãL])[ÌVÉÈ;€≠}º!œX…‹<1pﬂqâä~æ>Ü^ﬁL›‹ÃÙÁÅ>Û»m˛ìrÆ‹Ú€Æ_√ q≤$Axﬂ?Q!¨Û≤<PÌ1ƒ≠(èÇf ø7#‹c÷|ËzÆgÌ∆π¯ã¨ÈîäXMπ)P—bXØ^ÜR ˚~åOC⁄Dípê~°øò„ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0U-“Ä3óç∂û¸∏5A“§:÷0UˇÄ0	*ÜHÜ˜ Ç √ú‹U‰qú/ﬁz˛Aõ‘9†e8§–J=‡≤¶#{v(iOíênaΩˆœËÅÏ
+ˆép˛‹Ÿ7∂g	ÆcÒ¸í∫A"ZDi…4’Æ)[ÿ3ó®bb'R˘;6ï"cf√e+‰rf;=A»sòßØ{òejæX˚æN “_˘ßæˆT8“÷˝F•'üê“–âjp^ºYìÄZM;Háº3°Ô@~ˆÛäµ[ﬁ~Æ$75â§!—VÔp§Ï€‘<@ºC«√%Bç˜˙?·;;Dﬁõ1Xá#‰Ë”K£àóKÿ¶©ø/´N‹˛Gs	n)M# ÈIlK0äOÌ„ﬁFGÎ |Î“âÇÜ˙‹ D†T†Û–+â∞ﬂZ∞8Y`Ú@JÕ_œ¨’†¨Ms√¶Ïø°a#ﬂ9ækﬂTÓ…ÑÏAvôa÷®ù“['©PäÈ_Ò¡ï1≈˙|bˇÏÓ—Z	]ò÷+Qôßmô{~&”}?üÈ’∑©‡ iß‡*»$bï0j/dê—Ò4£©u
+Ò*Óî|v$˚npÃ€…È§ñ>Qßá?}„îe`K}∑Ïß÷Ωòö¥™¸GËx«éTı≤À˝9ìª4%À‘≈∂OÆ•)äHaâ∑PàˆxQ‘®5Œ1v¿•∞ìüÙ≠?≠R¯Ÿ\ó∏ÌLª&cpadY&u                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ˆY }äUºNõV…ﬁ’í;Ò%K07Ú⁄fWÎX`¯œ,ÖD~(˛1]"_:q03<l™W<iŒ⁄Fr…Z√éÁ—>èÄ/TrÀg‚âïN∏ÍtÔ¸⁄È Ü–ÅYYŒAp"÷`d√Ï&±T¡Í_í€ãŸ˘Ωˇ‚°z ]cD¬KCœ¨Bh†∆d∞Ø‹ë≤˘Õ¡
+›x`ﬁÎ+≈<ÂËú¨àuUq8Ù»ÚOÓÕ`Ô¢{<◊¿ôm‹É‹-ëË¯–Üë ‡9Üπëˇ˘≠ï90üÄ±d≤°ÜN¥h≤˙~n’#àS£¡u‘#âí£π÷ª˚SyÈçÖ	î
+endstream
+endobj
+78 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 77 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000125199 00001 n 
+77 2
+0000125334 00000 n 
+0000149725 00000 n 
+trailer
+<< /Size 79 /Root 3 1 R /Prev 123579 >>
+startxref
+149921
+%%EOF
